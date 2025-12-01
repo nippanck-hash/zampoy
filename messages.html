@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAMPUY Mentorship - Messages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="instagram-header">
+        <div class="logo">ZAMPUY</div>
+        <div class="header-icons">
+            <button>❤️</button>
+            <button>💬</button>
+            <button class="theme-toggle">🌙</button>
+        </div>
+        <button class="hamburger">☰</button>
+    </header>
+    <nav class="sidebar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Explore</a></li>
+            <li><a href="live.html">Live</a></li>
+            <li><a href="messages.html">Messages</a></li>
+            <li><a href="profile.html">Profile</a></li>
+        </ul>
+    </nav>
+    <main class="messages-main">
+        <div class="convo-list">
+            <div class="convo" onclick="openChat('chat1')">
+                <img src="assets/avatar1.jpg" alt="User">
+                <p>John Doe</p>
+                <span>Last message...</span>
+            </div>
+            <!-- More placeholders -->
+        </div>
+        <div class="chat-panel">
+            <div class="messages">
+                <div class="bubble">Hi!</div>
+                <div class="bubble reply">Hello!</div>
+            </div>
+            <input type="text" placeholder="Type a message...">
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

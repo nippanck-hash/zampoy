@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAMPUY Mentorship - Explore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="instagram-header">
+        <div class="logo">ZAMPUY</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search">
+        </div>
+        <div class="header-icons">
+            <button>❤️</button>
+            <button>💬</button>
+            <button class="theme-toggle">🌙</button>
+        </div>
+        <button class="hamburger">☰</button>
+    </header>
+    <nav class="sidebar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="search.html">Explore</a></li>
+            <li><a href="live.html">Live</a></li>
+            <li><a href="messages.html">Messages</a></li>
+            <li><a href="profile.html">Profile</a></li>
+        </ul>
+    </nav>
+    <main class="instagram-main">
+        <div class="explore-search">
+            <input type="text" placeholder="Search courses, mentors...">
+        </div>
+        <div class="explore-grid">
+            <div class="thumb" onclick="window.location='profile.html'"><img src="assets/thumbnail1.jpg" alt="Course"></div>
+            <!-- Masonry-style grid, responsive -->
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
